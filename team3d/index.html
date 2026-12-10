@@ -6,7 +6,14 @@
 <title>솔유니 — 지금 일하는 AI 담당자</title>
 <style>
   html,body{margin:0;height:100%;background:#0b1220;overflow:hidden;font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR",sans-serif}
-  #c{position:fixed;inset:0;width:100%;height:100%;display:block}
+  #c{position:fixed;inset:0;width:100%;height:100%;display:block;opacity:0;transition:opacity .45s ease}
+  /* 12-08 첫 화면 먼저: 3D가 준비될 때까지 미리 찍은 그림을 보여 주고, 준비되면 바꿔 끼운다 */
+  body{background:#0b1220 url(./preview.webp) 50% 50%/cover no-repeat}
+  @media (max-aspect-ratio:1/1){body{background-image:url(./preview-m.webp)}} /* 휴대폰 세로: 휴대폰에서 찍은 같은 자리 그림 */
+  body.ready #c{opacity:1}
+  body:not(.ready) #labels{visibility:hidden}
+  @media (prefers-reduced-motion:reduce){#c{transition:none}}
+  body.embed #c{opacity:1;transition:none} /* 12-10 끼운 쪽에서는 바깥 쪽이 그림→3D를 서서히 바꾼다(두 번 흐려지지 않게) */
   #labels{position:fixed;inset:0;pointer-events:none}
   .tag{position:absolute;transform:translate(-50%,-100%);display:flex;flex-direction:column;align-items:center;gap:4px;background:none;border:0;padding:0;font:inherit;cursor:pointer;pointer-events:auto}
   .tag.sel .chip{border-color:#FFC163;box-shadow:0 0 0 2px rgba(255,193,99,.45),0 6px 18px rgba(0,0,0,.35)}
