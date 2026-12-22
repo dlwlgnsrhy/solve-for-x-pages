@@ -68,4 +68,5 @@
 
 ## 연락
 - 문의: soluni@solve-for-x.net
+- 영어 사이트: https://solunistudio.com/ (같은 회사가 운영)
 - 전체 페이지 색인: https://www.solve-for-x.net/sitemap.xml

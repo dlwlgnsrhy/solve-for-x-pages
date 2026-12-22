@@ -1051,4 +1051,5 @@ select count(*) as policies from pg_policies;  -- 접근 규칙도 같은 수인
 ## 연락
 
 - 문의: soluni@solve-for-x.net
+- 영어 사이트: https://solunistudio.com/ (같은 회사가 운영)
 - 전체 페이지 색인: https://www.solve-for-x.net/sitemap.xml
