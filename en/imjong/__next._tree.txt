@@ -4,4 +4,4 @@
 :HL["/_next/static/chunks/0vq0kb-ad12hz.css","style"]
 :HL["/_next/static/chunks/1u_zls76tuym5.css","style"]
 :HL["/brand/en/dt-lists.webp","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"en","param":null,"prefetchHints":4192,"slots":{"children":{"name":"imjong","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"uiQ4Ld8pUeLuUIF7tNVs6"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"en","param":null,"prefetchHints":4192,"slots":{"children":{"name":"imjong","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"lTPPBwvfGIDB-8CnBd85r"}
