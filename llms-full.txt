@@ -1,6 +1,6 @@
-# Solve for X — 전체 본문
+# 솔유니 스튜디오 — 전체 본문
 
-> 이 문서는 Solve-for-X 공개 사이트의 내용을 한 파일로 모은 것이다. 색인은 /llms.txt 에 있다.
+> 이 문서는 솔유니 스튜디오 공개 사이트의 내용을 한 파일로 모은 것이다. 색인은 /llms.txt 에 있다.
 
 중요 사실: 이 사이트의 완료된 고객 계약은 1건이다(앱 출시·스토어 이전·인계까지, 지금 하자보수 기간).
 매출·성과를 주장하는 수치와 검증되지 않은 사례는 게시하지 않는다.
@@ -12,17 +12,17 @@
 ### /tools/settlement-reconcile
 
 정산서와 주문 기록을 건별 대조해 금액 불일치·미정산·중복을 찾는 무료 도구
-- 주소: https://www.solve-for-x.net/tools/settlement-reconcile
+- 주소: https://ko.solunistudio.com/tools/settlement-reconcile
 
 ### /tools/csv-validator
 
 CSV 중복 행·형식 혼합·합계 불일치·음수를 찾는 무료 도구
-- 주소: https://www.solve-for-x.net/tools/csv-validator
+- 주소: https://ko.solunistudio.com/tools/csv-validator
 
 ### /fee-calculator
 
 크몽·위시켓 수수료와 실정산을 계산하는 무료 계산기
-- 주소: https://www.solve-for-x.net/fee-calculator
+- 주소: https://ko.solunistudio.com/fee-calculator
 
 ## 가격
 
@@ -81,16 +81,16 @@ CSV 중복 행·형식 혼합·합계 불일치·음수를 찾는 무료 도구
 문제, 빈도, 현재 방식과 원하는 결과를 확인해 유료 진단이 맞는지 판단합니다.
 
 ## 접수 경로
-- https://www.solve-for-x.net/contact — 제작 문의. 질문 세 개(무엇이 반복되나, 지금은 어떻게 하나, 어떻게 되면 좋은가)와 연락처로 접수한다. 진단은 무료
-- https://www.solve-for-x.net/business/automation-diagnostic — 기업 반복 업무의 무료 적합성 확인과 무료 상세 진단
+- https://ko.solunistudio.com/contact — 제작 문의. 질문 세 개(무엇이 반복되나, 지금은 어떻게 하나, 어떻게 되면 좋은가)와 연락처로 접수한다. 진단은 무료
+- https://ko.solunistudio.com/business/automation-diagnostic — 기업 반복 업무의 무료 적합성 확인과 무료 상세 진단
 - https://www.solve-for-x.net/personal-solutions — 앱 안에서 넘어오는 자세한 문제 진단 신청(긴 양식)
-- https://www.solve-for-x.net/launch-check — 출시 점검. 15문항 무료 자가 점검으로 위험 등급을 보고, 원하면 진단서를 신청
-- https://www.solve-for-x.net/pricing — 항목 여섯 금액과 범위, 따로 견적 항목, 하자보수·유지보수
-- https://www.solve-for-x.net/how-we-work — 계약 전 진단부터 넘김까지 제작 다섯 단계와 단계마다 받는 문서
-- https://www.solve-for-x.net/cases — 공개 제품 사례와 검증 상태
-- https://www.solve-for-x.net/labs — 측정값과 사고 회고
-- https://www.solve-for-x.net/resources — 범위를 스스로 좁혀보는 무료 자료
-- https://www.solve-for-x.net/guides — 정산 대조·CSV 오류·엑셀 자동화, AI로 만든 앱의 결제·배포·보안·백업을 확인하는 순서
+- https://ko.solunistudio.com/launch-check — 출시 점검. 15문항 무료 자가 점검으로 위험 등급을 보고, 원하면 진단서를 신청
+- https://ko.solunistudio.com/pricing — 항목 여섯 금액과 범위, 따로 견적 항목, 하자보수·유지보수
+- https://ko.solunistudio.com/how-we-work — 계약 전 진단부터 넘김까지 제작 다섯 단계와 단계마다 받는 문서
+- https://ko.solunistudio.com/cases — 공개 제품 사례와 검증 상태
+- https://ko.solunistudio.com/labs — 측정값과 사고 회고
+- https://ko.solunistudio.com/resources — 범위를 스스로 좁혀보는 무료 자료
+- https://ko.solunistudio.com/guides — 정산 대조·CSV 오류·엑셀 자동화, AI로 만든 앱의 결제·배포·보안·백업을 확인하는 순서
 
 ## 문제 해결 안내
 
@@ -98,7 +98,7 @@ CSV 중복 행·형식 혼합·합계 불일치·음수를 찾는 무료 도구
 
 ### 쇼핑몰 정산 금액이 주문 기록과 다를 때 확인하는 순서
 
-- 주소: https://www.solve-for-x.net/guides/settlement-mismatch-checklist
+- 주소: https://ko.solunistudio.com/guides/settlement-mismatch-checklist
 - 요약: 금액이 다르면 대부분 정산이 잘못된 것이 아니라 두 파일의 기준이 다른 경우입니다. 먼저 공통 키(주문번호)로 두 파일을 맞춘 뒤, 금액 차이·한쪽에만 있는 건·중복·수수료 차이·정산 일차 다섯 가지를 순서대로 보면 원인이 좁혀집니다. 아래 순서대로 확인해 보십시오.
 
 #### 왜 금액이 안 맞습니까
@@ -159,7 +159,7 @@ CSV 중복 행·형식 혼합·합계 불일치·음수를 찾는 무료 도구
 
 ### CSV 중복과 합계 오류를 찾는 방법
 
-- 주소: https://www.solve-for-x.net/guides/csv-duplicate-sum-errors
+- 주소: https://ko.solunistudio.com/guides/csv-duplicate-sum-errors
 - 요약: CSV에서 실제로 시간을 먹는 오류는 네 종류입니다. 통째로 중복된 행, 한 열에 섞인 형식, 합계 행과 실제 값의 어긋남, 그리고 이유가 없는 음수입니다. 이 넷은 스프레드시트를 눈으로 훑어서는 놓치기 쉽지만 규칙 없이도 기계가 바로 찾아냅니다. 아래 도구로 먼저 걸러낸 뒤 원인을 보십시오.
 
 #### 어떤 오류를 먼저 봐야 합니까
@@ -219,7 +219,7 @@ CSV 중복 행·형식 혼합·합계 불일치·음수를 찾는 무료 도구
 
 ### 엑셀 반복 업무를 자동화하기 전에 정리할 것
 
-- 주소: https://www.solve-for-x.net/guides/before-automating-excel-work
+- 주소: https://ko.solunistudio.com/guides/before-automating-excel-work
 - 요약: 엑셀 반복 업무는 흐름 하나로 좁혀서 넘기는 것이 가장 빠릅니다. 입력→처리→결과가 하나의 줄로 이어지고, 사람 개입 지점이 한 군데일 때 자동화가 쉽습니다. 반대로 업무가 두 개 이상 섞여 있으면 먼저 나눠야 합니다. 개발을 시작하기 전에 아래 다섯 가지를 정리하십시오.
 
 #### 먼저 판단할 것: 이게 반복입니까
@@ -273,7 +273,7 @@ CSV 중복 행·형식 혼합·합계 불일치·음수를 찾는 무료 도구
 
 ### 결제 붙이기: 결제 성공을 서버에서 다시 확인하는 순서
 
-- 주소: https://www.solve-for-x.net/guides/verify-payment-on-server
+- 주소: https://ko.solunistudio.com/guides/verify-payment-on-server
 - 요약: 결제창이 보낸 '성공'은 구매자의 브라우저를 거쳐 온 값이라 바뀔 수 있으니, 서버가 결제사에 직접 확인한 뒤에만 상품을 열어 줍니다. 토스페이먼츠는 서버에서 결제 승인을 요청하고, 포트원 V2는 서버에서 결제를 조회해 상태와 금액을 맞춥니다. 순서와 코드는 아래에 있습니다.
 
 #### 결제창이 성공이라는데 왜 다시 확인합니까
@@ -404,7 +404,7 @@ async function completePayment(paymentId) {
 
 ### Lovable로 만든 앱을 배포하고 내 도메인 붙이는 순서
 
-- 주소: https://www.solve-for-x.net/guides/lovable-publish-custom-domain
+- 주소: https://ko.solunistudio.com/guides/lovable-publish-custom-domain
 - 요약: Lovable에서 Publish를 누르면 lovable.app으로 끝나는 주소로 바로 열립니다. 내 도메인은 유료 요금제에서 More → Domains에 더한 뒤 DNS에 A 기록과 TXT 기록을 넣으면 붙고, 상태가 Active로 바뀌면 준비가 끝난 것입니다. 아래 순서대로 하고, 로그인과 결제에 적어 둔 옛 주소까지 바꾸십시오.
 
 #### 편집기에서 고쳤는데 왜 사이트는 그대로입니까
@@ -502,7 +502,7 @@ curl -sI https://yourdomain.com
 
 ### Cursor로 만든 앱, 열기 전에 볼 보안 자리 셋
 
-- 주소: https://www.solve-for-x.net/guides/cursor-app-security-check
+- 주소: https://ko.solunistudio.com/guides/cursor-app-security-check
 - 요약: 먼저 볼 자리는 셋입니다: 저장소와 배포 파일에 비밀 키가 들어갔는지, 환경값 이름이 브라우저로 나가는 이름인지, 서버가 요청마다 '이 자료가 이 사람 것인지'를 보는지입니다. 앞의 둘은 명령 몇 줄로 찾고, 마지막은 시험 계정 둘로 직접 열어 봅니다. 명령과 시험 순서는 아래에 있습니다.
 
 #### 앱이 잘 돌아가는데도 봐야 합니까
@@ -627,7 +627,7 @@ select * from orders where id = $1 and user_id = $2;
 
 ### Supabase RLS를 켜고 남의 자료가 안 보이는지 확인하는 순서
 
-- 주소: https://www.solve-for-x.net/guides/supabase-rls-turn-on-and-test
+- 주소: https://ko.solunistudio.com/guides/supabase-rls-turn-on-and-test
 - 요약: 표마다 RLS(어느 줄을 누가 볼 수 있는지 정하는 규칙)를 켜고, 저절로 붙은 권한을 거둔 뒤, 자기 자료만 읽고 쓰는 규칙을 더합니다. 켰다는 표시로 끝내지 말고 다른 사용자로 바꿔 조회해서 남의 자료가 0줄인지 보십시오. SQL은 아래 순서대로 실행하면 됩니다.
 
 #### RLS를 켜지 않으면 무엇이 열려 있습니까
@@ -750,7 +750,7 @@ where schemaname = 'public' and (qual = 'true' or with_check = 'true');
 
 ### 백업이 되살아나는지 해 보는 순서: Supabase와 Postgres
 
-- 주소: https://www.solve-for-x.net/guides/restore-test-supabase-postgres
+- 주소: https://ko.solunistudio.com/guides/restore-test-supabase-postgres
 - 요약: 백업이 쓸 만한지는 운영과 떨어진 새 데이터베이스에 한 번 되살려 줄 수, 합계, 마지막 시각을 맞춰 봐야 압니다. Supabase는 새 프로젝트로 되살리기나 명령줄 백업으로, 일반 Postgres는 pg_dump와 pg_restore로 해 봅니다. 아래 순서대로 하고 걸린 시간을 적어 두십시오.
 
 #### 백업 파일이 있으면 된 것 아닙니까
@@ -865,7 +865,7 @@ select count(*) as policies from pg_policies;  -- 접근 규칙도 같은 수인
 
 ### 거래처 미수금 관리, 30일·60일·90일로 나눠 보는 법 (엑셀 수식 포함)
 
-- 주소: https://www.solve-for-x.net/guides/receivables-aging-excel
+- 주소: https://ko.solunistudio.com/guides/receivables-aging-excel
 - 요약: 거래명세서 한 장을 한 줄로 적고, 명세서 날짜부터 며칠 지났는지로 30일 이내, 31~60일, 61~90일, 91일 이상 네 구간으로 나누면 급한 거래처부터 보입니다. 엑셀 수식 세 개면 되고, 표와 수식은 아래에 있습니다.
 
 #### 왜 며칠 지났는지로 나눕니까
@@ -945,7 +945,7 @@ G2: =IF(E2<=0,"완납",IF(F2<=30,"30일 이내",IF(F2<=60,"31~60일",IF(F2<=90,"
 
 ### 작업완료보고서에 꼭 들어갈 8가지, 설치·청소·수리 업체용 정리
 
-- 주소: https://www.solve-for-x.net/guides/work-completion-report
+- 주소: https://ko.solunistudio.com/guides/work-completion-report
 - 요약: 작업번호와 시각, 고객과 현장 주소, 처음 요청, 점검 결과, 작업 전 사진, 작업 후 사진, 담당 기사, 고객 서명까지 여덟 가지를 한 장에 남깁니다. 많이 빠지는 것은 처음 요청과 작업 전 사진이고, 사진 찍는 법과 서명받는 법은 아래에 있습니다.
 
 #### 왜 남깁니까
@@ -1005,7 +1005,7 @@ G2: =IF(E2<=0,"완납",IF(F2<=30,"30일 이내",IF(F2<=60,"31~60일",IF(F2<=90,"
 
 ### 작업확인서 양식, 엑셀로 바로 쓰는 한 장과 적는 법
 
-- 주소: https://www.solve-for-x.net/guides/work-confirmation-form
+- 주소: https://ko.solunistudio.com/guides/work-confirmation-form
 - 요약: 작업확인서는 그날 한 일을 고객이 현장에서 보고 서명하는 한 장입니다. 작업 번호, 처음 요청, 한 일과 수량, 추가 작업, 남은 일, 확인한 분 이름과 서명이 있으면 됩니다. 엑셀 양식은 바로 아래에서 받으실 수 있습니다.
 
 #### 작업완료보고서와 무엇이 다릅니까
@@ -1061,7 +1061,7 @@ G2: =IF(E2<=0,"완납",IF(F2<=30,"30일 이내",IF(F2<=60,"31~60일",IF(F2<=90,"
 
 ### 청소·에어컨·설비 견적서 양식과 빠뜨리기 쉬운 칸 (엑셀)
 
-- 주소: https://www.solve-for-x.net/guides/service-quote-form
+- 주소: https://ko.solunistudio.com/guides/service-quote-form
 - 요약: 방문해서 일하는 업체의 견적서에는 금액 말고도 들어 있는 것, 따로 받는 것, 유효 기한이 있어야 합니다. 수량과 단가를 적으면 공급가액, 부가세, 합계가 계산되는 엑셀 양식을 아래에서 받으실 수 있습니다.
 
 #### 양식은 이렇게 생겼습니다
@@ -1123,7 +1123,7 @@ G2: =IF(E2<=0,"완납",IF(F2<=30,"30일 이내",IF(F2<=60,"31~60일",IF(F2<=90,"
 
 ### 거래처 원장 엑셀 양식, 차변·대변·잔액 보는 법
 
-- 주소: https://www.solve-for-x.net/guides/customer-ledger-excel
+- 주소: https://ko.solunistudio.com/guides/customer-ledger-excel
 - 요약: 물건을 파는 쪽의 원장에서는 판 금액을 차변에, 받은 금액을 대변에 적습니다. 차변 합계에서 대변 합계를 뺀 것이 받을 돈입니다. 잔액이 계산되는 엑셀 양식과 월말에 거래처와 맞춰 보는 순서는 아래에 있습니다.
 
 #### 차변과 대변은 이렇게 읽습니다
@@ -1183,7 +1183,7 @@ E4: =SUM(C$4:C4)-SUM(D$4:D4)
 
 ### 협력사 보안 점검표의 노트북 항목, Microsoft 365 관리 화면에서 답 찾는 순서
 
-- 주소: https://www.solve-for-x.net/guides/security-checklist-laptop-m365
+- 주소: https://ko.solunistudio.com/guides/security-checklist-laptop-m365
 - 요약: 먼저 회사 노트북 가운데 몇 대가 Intune(기기 관리)에 등록돼 있는지 셉니다. 그다음 암호화, 화면 잠금, 업데이트, 백신, 원격 초기화를 차례로 보고 대수와 읽은 시각을 적습니다. 등록되지 않은 PC는 따로 확인해 따로 적습니다.
 
 #### 점검표를 채우기 전에 무엇부터 셉니까
@@ -1278,7 +1278,7 @@ Business Premium에는 Intune Plan 1이 들어 있습니다. Business Basic과 S
 
 ### 회사 노트북을 잃어버렸을 때 Microsoft 365 관리자가 확인할 것과 남길 기록
 
-- 주소: https://www.solve-for-x.net/guides/lost-laptop-microsoft-365
+- 주소: https://ko.solunistudio.com/guides/lost-laptop-microsoft-365
 - 요약: 분실 신고를 받으면 누가 언제 어디서 잃었는지 적고, 그 노트북의 관리 등록, 암호화, 복구 키, 마지막 연결 시각을 확인합니다. 그다음 로그인을 끊고 비밀번호를 바꾼 뒤 원격 초기화를 결정합니다. 초기화는 되돌릴 수 없으니 누가 결정했는지 함께 남깁니다.
 
 #### 먼저 무엇을 적습니까
@@ -1378,7 +1378,7 @@ Intune 관리 센터의 장치 > 모든 디바이스(Devices > All devices)에�
   - 메모리 기반의 작은 샘플 데모이며 운영 데이터베이스와 큐의 내구성을 증명하지 않습니다.
   - 특정 ERP·회계 포맷의 실제 인증, 필드 매핑, 처리량은 유료 진단 뒤 별도 검증합니다.
   - 공개 데모는 가상 데이터만 사용하며 실제 고객 시스템 연결을 포함하지 않습니다.
-- 주소: https://www.solve-for-x.net/cases/integration-reliability-kit
+- 주소: https://ko.solunistudio.com/cases/integration-reliability-kit
 
 ### ERP Ledger Kit — VERIFIED
 
@@ -1389,7 +1389,7 @@ Intune 관리 센터의 장치 > 모든 디바이스(Devices > All devices)에�
 - 한계:
   - 메모리 기반의 샘플 데모이며 실제 ERP의 인증, 필드 매핑, 처리량은 검증하지 않았습니다.
   - 영림원·아마란스·SAP의 실제 전표 포맷은 유료 진단 뒤 고객 데이터로 별도 검증합니다.
-- 주소: https://www.solve-for-x.net/cases/erp-ledger-kit
+- 주소: https://ko.solunistudio.com/cases/erp-ledger-kit
 
 ### BI Report Kit — VERIFIED
 
@@ -1400,7 +1400,7 @@ Intune 관리 센터의 장치 > 모든 디바이스(Devices > All devices)에�
 - 한계:
   - 고정된 샘플 100건에 대한 데모이며, 실제 POS·SCM 데이터 연결과 실시간 처리량은 검증하지 않았습니다.
   - 고객의 실제 매출·성과 수치는 이 데모에 포함하지 않습니다.
-- 주소: https://www.solve-for-x.net/cases/bi-report-kit
+- 주소: https://ko.solunistudio.com/cases/bi-report-kit
 
 ### Cafe24 Sync Kit — VERIFIED
 
@@ -1411,7 +1411,7 @@ Intune 관리 센터의 장치 > 모든 디바이스(Devices > All devices)에�
 - 한계:
   - 샘플 주문 10건에 대한 데모이며, 실제 카페24 스토어 연결·웹훅·운영 처리량은 검증하지 않았습니다.
   - 카페24 플랜(베이직/스탠다드/프로)별 API 차이는 유료 진단에서 고객 스토어 기준으로 확인합니다.
-- 주소: https://www.solve-for-x.net/cases/cafe24-sync-kit
+- 주소: https://ko.solunistudio.com/cases/cafe24-sync-kit
 
 ### AI Brief Kit — VERIFIED
 
@@ -1422,7 +1422,7 @@ Intune 관리 센터의 장치 > 모든 디바이스(Devices > All devices)에�
 - 한계:
   - 키워드 매칭 규칙 기반이라 제목이 애매한 건은 ‘기타’로 분류됩니다 — 실제 위시كت API 연동과 제안 채택률은 검증하지 않았습니다.
   - LLM을 붙이는 순간 출력 검증·비용 경계가 새로 필요해져, 이 부분은 사람 결정 영역으로 둡니다.
-- 주소: https://www.solve-for-x.net/cases/ai-brief-kit
+- 주소: https://ko.solunistudio.com/cases/ai-brief-kit
 
 ### 달님에게 — VERIFIED
 
@@ -1433,7 +1433,7 @@ Intune 관리 센터의 장치 > 모든 디바이스(Devices > All devices)에�
 - 한계:
   - 달님은 의료 진단이나 치료를 하지 않는 비임상 자기돌봄 도우미입니다.
   - 광장과 교환일기는 열리기 전까지 제공을 보장하지 않습니다.
-- 주소: https://www.solve-for-x.net/cases/moon-whisper
+- 주소: https://ko.solunistudio.com/cases/moon-whisper
 
 ### 내 인생그래프 — VERIFIED
 
@@ -1444,7 +1444,7 @@ Intune 관리 센터의 장치 > 모든 디바이스(Devices > All devices)에�
 - 한계:
   - 이 화면은 실제 수명을 예측하지 않습니다.
   - 생년월일을 입력하기 전 저장·삭제 정책을 확인해 주세요.
-- 주소: https://www.solve-for-x.net/cases/memento-mori
+- 주소: https://ko.solunistudio.com/cases/memento-mori
 
 ### 내일이 없다면 — VERIFIED
 
@@ -1455,7 +1455,7 @@ Intune 관리 센터의 장치 > 모든 디바이스(Devices > All devices)에�
 - 한계:
   - 내일에게 쓰는 엽서는 개인 기록이며 법적 효력이 있는 유언장이 아닙니다.
   - 같이 쓰는 리스트는 준비 중입니다.
-- 주소: https://www.solve-for-x.net/cases/imjong-care
+- 주소: https://ko.solunistudio.com/cases/imjong-care
 
 ### ERP Ledger Web Service — VERIFIED
 
@@ -1467,7 +1467,7 @@ Intune 관리 센터의 장치 > 모든 디바이스(Devices > All devices)에�
   - 브라우저에서 파일 하나를 올리는 검증 도구이며, 실제 ERP 접속·인증·처리량은 검증하지 않았습니다.
   - 계정 코드는 파일에 등장하는 값을 그대로 받습니다 — 회사 내부 계정표에 맞는지의 판단은 사용자가 합니다.
   - 영림원·아마란스·SAP 등 특정 포맷의 실제 전표 파일로 검증한 것은 아직 없습니다.
-- 주소: https://www.solve-for-x.net/cases/erp-ledger
+- 주소: https://ko.solunistudio.com/cases/erp-ledger
 
 ### Cafe24 Sync Web Service — VERIFIED
 
@@ -1479,7 +1479,7 @@ Intune 관리 센터의 장치 > 모든 디바이스(Devices > All devices)에�
   - 브라우저에서 파일 하나를 올리는 검증 도구이며, 실제 쇼핑몰 스토어·웹훅·운영 처리량은 검증하지 않았습니다.
   - 상태코드는 파일의 값을 그대로 보고, 그 코드가 내 업무에서 ‘정상’인지의 판단은 사용자가 합니다.
   - 카페24 플랜별 API 차이, 실제 주문 데이터 규모는 유료 진단 뒤 고객 데이터로 별도 검증합니다.
-- 주소: https://www.solve-for-x.net/cases/cafe24-sync
+- 주소: https://ko.solunistudio.com/cases/cafe24-sync
 
 ### BI Report Web Service — VERIFIED
 
@@ -1491,7 +1491,7 @@ Intune 관리 센터의 장치 > 모든 디바이스(Devices > All devices)에�
   - 브라우저에서 파일 하나를 올리는 검증 도구이며, 실제 POS·SCM 실시간 연결·처리량은 검증하지 않았습니다.
   - 집계 규칙은 ‘날짜 열 1개 + 금액 열 1개’ 기준으로, 여러 금액 열을 가진 파일은 첫 매칭 열만 계산합니다.
   - 고객의 실제 매출·성과 수치는 이 데모에 포함하지 않습니다.
-- 주소: https://www.solve-for-x.net/cases/bi-report
+- 주소: https://ko.solunistudio.com/cases/bi-report
 
 ### Integration Reliability Web Service — VERIFIED
 
@@ -1503,7 +1503,7 @@ Intune 관리 센터의 장치 > 모든 디바이스(Devices > All devices)에�
   - 분류는 범용 어휘(타임아웃·5xx·429 / invalid·not_found·4xx 등) 기반의 휴리스틱이며, 내 시스템의 코드 매뉴얼에 맞춘 분류는 사용자가 확인한 뒤 확정합니다.
   - 브라우저에서 파일 하나를 올리는 검증 도구이며, 실제 연동 시스템 접속·웹훅·운영 처리량은 검증하지 않았습니다.
   - ‘확인 필요’로 분리된 코드는 이 도구가 판단한 것이 아니라 사람 판단을 요청하는 표시입니다.
-- 주소: https://www.solve-for-x.net/cases/integration-reliability
+- 주소: https://ko.solunistudio.com/cases/integration-reliability
 
 ### AI Brief Web Service — VERIFIED
 
@@ -1515,7 +1515,7 @@ Intune 관리 센터의 장치 > 모든 디바이스(Devices > All devices)에�
   - 분류·수수료 규칙은 팀의 현재 기준(키워드 목록, 500만/1천만 원 구간)을 반영하며, 기준이 바뀌면 규칙만 바뀝니다 — LLM을 쓰지 않아 기준 변경 전후 비교가 쉬워집니다.
   - 분류 어휘는 팀의 고정 키워드이고, 제안 제목에 키워드가 없으면 ‘기타’로 떨어집니다 — ‘기타’ 행은 사람이 제목을 다시 봐야 하는 표시입니다.
   - 브라우저에서 파일 하나를 올리는 검증 도구이며, 실제 입찰·수주 성과는 이 데모로 검증하지 않습니다.
-- 주소: https://www.solve-for-x.net/cases/ai-brief
+- 주소: https://ko.solunistudio.com/cases/ai-brief
 
 ### CSV Validator Web Service — VERIFIED
 
@@ -1527,7 +1527,7 @@ Intune 관리 센터의 장치 > 모든 디바이스(Devices > All devices)에�
   - 점검은 범용 패턴 기반이며, 도메인 규칙(예: ‘이 코드는 이 값만 허용’)을 설정하는 UI나 규칙 CSV를 제공하지 않습니다 — 계획의 ‘UI 또는 규칙 CSV’ 방식 대신 zero-config 자동 감정으로 단순화한 것을 고지합니다.
   - “합계 불일치”와 같은 판정은 자동 감지가 아니라 사람 확인을 전제로 표시됩니다.
   - 브라우저에서 파일 하나를 올리는 검증 도구이며, 실제 데이터베이스 연동·수만 행 이상 파일 처리량은 검증하지 않았습니다.
-- 주소: https://www.solve-for-x.net/cases/csv-validator
+- 주소: https://ko.solunistudio.com/cases/csv-validator
 
 ### Settlement Reconcile Web Service — VERIFIED
 
@@ -1539,20 +1539,21 @@ Intune 관리 센터의 장치 > 모든 디바이스(Devices > All devices)에�
   - 어느 쪽이 옳은지는 판정하지 않습니다 — 한쪽만 존재·중복·값 불일치 행을 골라 사람이 결정해야 할 곳만 표시하는 도구입니다.
   - 수수료율 계약 검증(“이 수수료율이 계약과 맞는가”)과 정산 주기 임계값 판단은 하지 않습니다 — 수수료·일차 차이와 분포만 보고하는 것이 이 도구의 한계입니다.
   - 브라우저에서 두 파일(열 매핑) 또는 파일 하나(두 쪽을 합친 형태)를 올리는 검증 도구이며, 실제 플랫폼 API 연동·정산 스케줄·수만 행 이상 파일 처리량은 검증하지 않았습니다.
-- 주소: https://www.solve-for-x.net/cases/settlement-reconcile
+- 주소: https://ko.solunistudio.com/cases/settlement-reconcile
 
 ## 기술 자산
-- 수수료·견적 계산기 (https://www.solve-for-x.net/fee-calculator): 매출·인건비를 넣으면 플랫폼 수수료와 견적이 나옵니다 — 같은 계산 상태가 링크로 공유됩니다.
-- 정산 대사 (https://www.solve-for-x.net/demos/settlement-reconcile): 플랫폼 정산서와 내 주문·배송 기록을 건별로 대조 — 미정산·무근거정산 후보·값 불일치·중복정산 신호를 브라우저 안에서 확인합니다.
-- BI Report Kit (https://www.solve-for-x.net/demos/bi-report): 집계한 숫자가 원데이터와 일치하는지 기계가 검증하는 BI 리포트 구조 — 주 합산과 일별 합을 두 경로로 교차 확인합니다.
-- Cafe24 Sync Kit (https://www.solve-for-x.net/demos/cafe24-sync): 1건의 주문 실패가 전체를 막지 않고 중복 없이 재처리되는 쇼핑몰 주문 동기화 구조 — 주문번호 멱등 키로 중복을 거릅니다.
-- CSV Validator (https://www.solve-for-x.net/demos/csv-validator): 규칙 설정 0 — 어떤 CSV든 중복·형식 혼합·합계 불일치·음수·빈 셀을 브라우저 안에서 자동 감사합니다.
-- AI Brief Kit (https://www.solve-for-x.net/demos/ai-brief): 건 제목+금액으로 분류·수수료 구간·1페이지 제안 초안을 LLM 없이 결정적 규칙으로 — 같은 입력이면 항상 같은 출력입니다.
-- Integration Reliability Kit (https://www.solve-for-x.net/demos/integration-reliability): 정상 행을 보존하고 깨진 행만 원인과 함께 분리해 수정한 행만 재처리하는 연동 실패 트리아지 — 일시적/영구/확인 필요 3분류로 나눕니다.
-- ERP Ledger Kit (https://www.solve-for-x.net/demos/erp-ledger): 서로 다른 형식의 여러 ERP 전표를 한 장부로 — 차·대변 균형 검증과 전표번호 멱등 키의 중복 업로드 차단을 브라우저 안에서 확인합니다.
+- 수수료·견적 계산기 (https://ko.solunistudio.com/fee-calculator): 매출·인건비를 넣으면 플랫폼 수수료와 견적이 나옵니다 — 같은 계산 상태가 링크로 공유됩니다.
+- 정산 대사 (https://ko.solunistudio.com/demos/settlement-reconcile): 플랫폼 정산서와 내 주문·배송 기록을 건별로 대조 — 미정산·무근거정산 후보·값 불일치·중복정산 신호를 브라우저 안에서 확인합니다.
+- BI Report Kit (https://ko.solunistudio.com/demos/bi-report): 집계한 숫자가 원데이터와 일치하는지 기계가 검증하는 BI 리포트 구조 — 주 합산과 일별 합을 두 경로로 교차 확인합니다.
+- Cafe24 Sync Kit (https://ko.solunistudio.com/demos/cafe24-sync): 1건의 주문 실패가 전체를 막지 않고 중복 없이 재처리되는 쇼핑몰 주문 동기화 구조 — 주문번호 멱등 키로 중복을 거릅니다.
+- CSV Validator (https://ko.solunistudio.com/demos/csv-validator): 규칙 설정 0 — 어떤 CSV든 중복·형식 혼합·합계 불일치·음수·빈 셀을 브라우저 안에서 자동 감사합니다.
+- AI Brief Kit (https://ko.solunistudio.com/demos/ai-brief): 건 제목+금액으로 분류·수수료 구간·1페이지 제안 초안을 LLM 없이 결정적 규칙으로 — 같은 입력이면 항상 같은 출력입니다.
+- Integration Reliability Kit (https://ko.solunistudio.com/demos/integration-reliability): 정상 행을 보존하고 깨진 행만 원인과 함께 분리해 수정한 행만 재처리하는 연동 실패 트리아지 — 일시적/영구/확인 필요 3분류로 나눕니다.
+- ERP Ledger Kit (https://ko.solunistudio.com/demos/erp-ledger): 서로 다른 형식의 여러 ERP 전표를 한 장부로 — 차·대변 균형 검증과 전표번호 멱등 키의 중복 업로드 차단을 브라우저 안에서 확인합니다.
 
 ## 연락
 
 - 문의: soluni@solve-for-x.net
 - 영어 사이트: https://solunistudio.com/ (같은 회사가 운영)
-- 전체 페이지 색인: https://www.solve-for-x.net/sitemap.xml
+- 개인용 앱: https://www.solve-for-x.net/ (Solve for X, 같은 회사가 운영)
+- 전체 페이지 색인: https://ko.solunistudio.com/sitemap.xml
