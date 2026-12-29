@@ -26,3 +26,4 @@ Disallow: /factory
 
 Host: https://www.solve-for-x.net
 Sitemap: https://www.solve-for-x.net/sitemap.xml
+Sitemap: https://www.solve-for-x.net/sitemap-moved.xml
