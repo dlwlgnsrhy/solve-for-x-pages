@@ -39,7 +39,7 @@
 </url>
 <url>
 <loc>https://www.solve-for-x.net/moonwhisper/</loc>
-<lastmod>2026-12-29T20:15:10Z</lastmod>
+<lastmod>2026-12-30T01:59:21Z</lastmod>
 <changefreq>weekly</changefreq>
 <priority>0.8</priority>
 </url>
@@ -63,7 +63,13 @@
 </url>
 <url>
 <loc>https://www.solve-for-x.net/question-diary/</loc>
-<lastmod>2026-12-29T19:29:29Z</lastmod>
+<lastmod>2026-12-30T01:59:21Z</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.solve-for-x.net/diary-date/</loc>
+<lastmod>2026-12-30T01:59:21Z</lastmod>
 <changefreq>weekly</changefreq>
 <priority>0.8</priority>
 </url>
