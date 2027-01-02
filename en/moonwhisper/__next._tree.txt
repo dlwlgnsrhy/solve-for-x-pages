@@ -1,6 +1,6 @@
-:HL["/_next/static/chunks/001yu8dibjm--.css","style"]
+:HL["/_next/static/chunks/1fe7q17h5a-_p.css","style"]
 :HL["/_next/static/chunks/17vfl6-unq_fr.css","style"]
 :HL["/_next/static/media/Inter_latin.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/chunks/24paz_3qesf35.css","style"]
 :HL["/brand/en/mw-reply.webp","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"en","param":null,"prefetchHints":4192,"slots":{"children":{"name":"moonwhisper","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"YjT-COJqv9TghghJuZxIO"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"en","param":null,"prefetchHints":4192,"slots":{"children":{"name":"moonwhisper","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"ofgY3dX2SUv_rPEofzZuI"}
